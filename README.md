@@ -1,1 +1,0 @@
-# srijankumar-zepto-capstone
